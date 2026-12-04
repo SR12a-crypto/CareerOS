@@ -2,7 +2,8 @@
 
 A student-focused AI career companion for exploring interests, reviewing a chosen career goal, and planning practical next steps across a ten-year horizon.
 
-**Live website:** [career-os-am6czugx.manus.space](https://career-os-am6czugx.manus.space)
+**Live website (cinematic):** [career-os-cinematic.netlify.app](https://career-os-cinematic.netlify.app)  
+**Original app:** [career-os-am6czugx.manus.space](https://career-os-am6czugx.manus.space)
 
 ## Features
 
