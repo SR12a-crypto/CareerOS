@@ -12,6 +12,20 @@ A server-side AI coach answers questions with optional web research. The goal re
 
 Profiles and reports are saved in the current browser, not an account database. Local-data clearing and outdated-report warnings are included. AI guidance is not a validated aptitude test or a prediction of future outcomes. Important admissions, licensing, cost, and career requirements should be checked with official local sources.
 
+## Cinematic site (`site/`)
+
+A static, no-build version of Career OS with three real-time three.js scenes:
+
+- **The well**: fall down a shaft of 144 career screens that play faster as you scroll, then land in a rotunda where a featured career is pulled off the wall with a glow matched to its image.
+- **The route**: Moon dust clears, Earth rises, and a trajectory draws itself to 384,400 km with roadmap milestones.
+- **The shelf**: the ten-question result is counted down from fifth to first as disc cases on a turning platter; opening one rolls the disc out and dives into the roadmap.
+
+Career images in `site/img/` were generated with SD-Turbo (stabilityai/sd-turbo). three.js, GSAP and Lenis load from public CDNs.
+
+Run locally with any static server, for example `npx serve site`. It deploys to GitHub Pages through `.github/workflows/pages.yml` on every push to `main` that touches `site/` (enable Pages with source "GitHub Actions" in the repository settings).
+
+Outside claude.ai the AI ranking falls back to the built-in local scoring model, so the site always works without keys.
+
 ## Technology
 
 React 19, TypeScript, Vite, Tailwind CSS, Wouter, and Three.js power the frontend. The backend uses Node.js, Express, tRPC, and Zod. AI credentials remain server-side. The current application does not require a database; optional starter database helpers remain in the repository.
